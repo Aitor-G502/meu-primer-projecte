@@ -1,0 +1,1 @@
+Este es un proyecto de clase para ver como se usa git y github para posteriormente implementarlo en una web real
